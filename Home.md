@@ -64,3 +64,17 @@ V /^         V /^
 🔴           🔴
 x             7
 ```
+
+Enlaces bidireccionales.
+
+Solo es necesario medir el diferencial de cada rama del arbol para deducir cualquier par diferencial. 
+
+Una formula direccional es aquella que depende de cual sea el sentido en el que se recorra el enlace. 
+
+Un enlace es bidireccional si se puede aplicar la inversa en un enlace para obtener la formula direccionada para el sentido opuesto.
+
+En redes (básicas) la fórmula debe ser un diferencial.
+
+En toda red de Kirchhoff se cumple que un camino cerrado (aquel en que se empieza en el mismo nodo que se acaba) la suma de estos diferenciales da 0.
+
+Este valir designad es la **Tensión**. 
